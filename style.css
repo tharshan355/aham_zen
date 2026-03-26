@@ -1,0 +1,28 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #000; overflow: hidden; font-family: 'Segoe UI', sans-serif; }
+
+#canvas-container { position: fixed; top: 0; left: 0; z-index: 1; }
+
+.ui-overlay {
+    position: relative; z-index: 10; height: 100vh;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+}
+
+h1 { 
+    color: #fff; font-weight: 100; letter-spacing: 20px; 
+    opacity: 0.2; pointer-events: none; text-indent: 20px;
+}
+
+input {
+    margin-top: 60px; background: transparent; border: none;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    color: #fff; padding: 15px; width: 400px; text-align: center;
+    font-size: 1.2rem; outline: none; transition: 0.8s ease;
+}
+
+input:focus { border-bottom: 1px solid rgba(255,255,255,0.5); width: 450px; }
+
+#status { 
+    position: fixed; bottom: 40px; color: #1a1a1a; 
+    font-size: 9px; letter-spacing: 6px; text-transform: uppercase; 
+}
